@@ -1,4 +1,4 @@
-# 👋 Hi, I'm RetroMatt2077 (Matt Swartz)
+# 👋 Yo, I'm Lor3man.
 
 **Python Developer | AI Enthusiast | Retro Gaming Fanatic | RPG World-Builder**
 
@@ -16,9 +16,9 @@ I'm a passionate self-taught Python developer from Arizona, building fun, intera
 From classic arcade clones and full-featured RPG toolkits to intelligent chatbots with beautiful GUIs, I love turning ideas into playable, useful software.
 
 - 🌵 Based in Arizona (UTC-7)
-- 🎮 Obsessed with retro games and tabletop RPGs
+- 🎮 Obsessed with retro games.
 - 🤖 Currently diving deep into AI agents and LLM-powered experiences
-- 📫 Connect with me: [Linktree](https://linktr.ee/retromatt2077) | [@retromatt2077 on X](https://x.com/retromatt2077)
+- 📫 Connect with me: [Linktree](https://linktr.ee/Lor3man) | [@Lor3man on X](https://x.com/Lor3man)
 
 ---
 
@@ -26,10 +26,10 @@ From classic arcade clones and full-featured RPG toolkits to intelligent chatbot
 
 | Repository | Description | Tech Stack |
 |------------|-------------|------------|
-| **[RPG-Toolkit-Collection](https://github.com/RetroMatt2077/RPG-Toolkit-Collection)** | Complete suite for Dungeon Masters & players: dice roller, NPC generator, loot, dungeon creator & full text RPG | Python, Procedural Gen |
-| **[Python-Mini-Projects-Collection](https://github.com/RetroMatt2077/Python-Mini-Projects-Collection)** | 30+ fun scripts: fractals, particle engines, Game of Life, Matrix rain, and more visual effects | Python, Turtle, Pygame |
-| **[AI-Chatbots](https://github.com/RetroMatt2077/AI-Chatbots)** | Rule-based + LLM-powered chatbots with Kivy GUIs, memory, and RPG Dungeon Master mode | Kivy, OpenRouter, JSON |
-| **[mini-game-collection](https://github.com/RetroMatt2077/mini-game-collection)** | Classic arcade games: Snake, Pong, Flappy Bird, Asteroids, Brick Breaker & more | Pygame |
+| **[RPG-Toolkit-Collection](https://github.com/Lor3man/RPG-Toolkit-Collection)** | Complete suite for Dungeon Masters & players: dice roller, NPC generator, loot, dungeon creator & full text RPG | Python, Procedural Gen |
+| **[Python-Mini-Projects-Collection](https://github.com/Lor3man/Python-Mini-Projects-Collection)** | 30+ fun scripts: fractals, particle engines, Game of Life, Matrix rain, and more visual effects | Python, Turtle, Pygame |
+| **[AI-Chatbots](https://github.com/Lor3man/AI-Chatbots)** | Rule-based + LLM-powered chatbots with Kivy GUIs, memory, and RPG Dungeon Master mode | Kivy, OpenRouter, JSON |
+| **[mini-game-collection](https://github.com/Lor3man/mini-game-collection)** | Classic arcade games: Snake, Pong, Flappy Bird, Asteroids, Brick Breaker & more | Pygame |
 
 ---
 
@@ -44,7 +44,7 @@ From classic arcade clones and full-featured RPG toolkits to intelligent chatbot
 
 ### 📊 GitHub Stats
 
-![RetroMatt2077's GitHub Stats](https://github-readme-stats.vercel.app/api?username=RetroMatt2077&show_icons=true&theme=radical)
+![Lor3man's GitHub Stats](https://github-readme-stats.vercel.app/api?username=RetroMatt2077&show_icons=true&theme=radical)
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=RetroMatt2077&layout=compact&theme=radical)
 
 ---
