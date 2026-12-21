@@ -44,8 +44,8 @@ From classic arcade clones and full-featured RPG toolkits to intelligent chatbot
 
 ### 📊 GitHub Stats
 
-![Lor3man's GitHub Stats](https://github-readme-stats.vercel.app/api?username=RetroMatt2077&show_icons=true&theme=radical)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=RetroMatt2077&layout=compact&theme=radical)
+![Lor3man's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Lor3man&show_icons=true&theme=radical)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Lor3man&layout=compact&theme=radical)
 
 ---
 
@@ -62,8 +62,8 @@ From classic arcade clones and full-featured RPG toolkits to intelligent chatbot
 
 Whether you're a fellow Pythonista, RPG player, or AI tinkerer — feel free to reach out!
 
-- **X / Twitter**: [@retromatt2077](https://x.com/retromatt2077)
-- **Linktree**: [linktr.ee/retromatt2077](https://linktr.ee/retromatt2077)
+- **X**: [@Lor3man](https://x.com/Lor3man)
+- **Linktree**: [linktr.ee/Lor3man](https://linktr.ee/Lor3man)
 
 ---
 
